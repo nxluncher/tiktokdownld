@@ -1,0 +1,30 @@
+{
+  "name": "TikTokDownloader",
+  "displayName": "TikTok İndirici",
+  "expo": {
+    "name": "TikTok İndirici",
+    "slug": "tiktokdownloader",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#000000",
+      "resizeMode": "contain"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.tiktokdownloader"
+    },
+    "android": {
+      "package": "com.tiktokdownloader",
+      "permissions": [
+        "INTERNET",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE"
+      ]
+    }
+  }
+}
